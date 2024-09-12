@@ -1,5 +1,5 @@
 
-같은 내용의 [컨벤션 페이지](https://ginger-bread.notion.site/e4a51bcb01f4426cb213378cb053d551?pvs=4) (가독성이 좀더 좋습니다!)  
+같은 내용의 [노션 컨벤션 페이지](https://ginger-bread.notion.site/e4a51bcb01f4426cb213378cb053d551?pvs=4) (가독성이 좀더 좋습니다!)  
 
 ---
 
